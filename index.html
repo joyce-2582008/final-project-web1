@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joyce Margareth Sembiring — Personal Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sky-50/70 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans transition-colors duration-300 flex flex-col min-h-screen">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-sky-200/80 dark:border-slate-800 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center gap-4">
+            <a href="index.html" class="font-serif text-xl font-bold text-slate-900 dark:text-white tracking-tight">
+                Joyce Margareth Sembiring
+            </a>
+            <nav class="flex flex-wrap items-center gap-6 text-sm font-medium">
+                <a href="index.html" class="text-slate-900 dark:text-white font-semibold border-b-2 border-pink-400 pb-0.5">Home</a>
+                <a href="about.html" class="text-slate-500 dark:text-slate-400 hover:text-pink-500 transition">About</a>
+                <a href="portfolio.html" class="text-slate-500 dark:text-slate-400 hover:text-pink-500 transition">Portfolio</a>
+                <a href="grade.html" class="text-slate-500 dark:text-slate-400 hover:text-pink-500 transition">Grade System</a>
+                <a href="registration.html" class="bg-sky-500 hover:bg-pink-400 text-white px-4 py-2 rounded-lg font-semibold transition shadow-sm">Register</a>
+                <button id="themeToggle" type="button" class="border border-pink-300 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-3.5 py-1.5 rounded-lg text-xs font-semibold hover:bg-pink-50 transition">
+                    Dark
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="max-w-6xl mx-auto px-6 py-16 md:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left Text Column -->
+                <div class="lg:col-span-7 space-y-5">
+                    <p class="text-xs font-semibold tracking-wide text-pink-500 dark:text-pink-400">
+                        Information System Student - UNAI
+                    </p>
+                    <h1 class="font-serif text-4xl sm:text-5xl md:text-[52px] font-bold text-slate-900 dark:text-white leading-[1.15]">
+                        Hi, I'm Joyce Margareth Sembiring. This is my personal website for my projects.
+                    </h1>
+                    <p class="text-slate-600 dark:text-slate-300 text-base leading-relaxed max-w-xl">
+                        I am an undergraduate Information Systems student at Universitas Advent Indonesia (UNAI), interested in front-end web development and software design. Currently learning how to create responsive layouts and interactive web apps using HTML, Tailwind CSS, and JavaScript, while also practicing object-oriented programming in Java and relational databases with MySQL.
+                    </p>
+                    <div class="pt-2 flex flex-wrap gap-3">
+                        <a href="portfolio.html" class="bg-sky-500 hover:bg-pink-400 text-white text-sm font-semibold px-5 py-2.5 rounded-lg shadow-sm transition">
+                            View Portfolio
+                        </a>
+                        <a href="about.html" class="bg-white dark:bg-slate-900 border border-pink-300 dark:border-slate-700 text-slate-800 dark:text-slate-200 hover:bg-pink-50 dark:hover:bg-slate-800 text-sm font-semibold px-5 py-2.5 rounded-lg transition">
+                            About Me
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Photo Card -->
+<div class="lg:col-span-5 flex justify-center lg:justify-end">
+    <div class="bg-gradient-to-br from-sky-100 to-pink-100 dark:from-slate-800 dark:to-slate-900 p-3 rounded-2xl border border-sky-200 dark:border-slate-700 shadow-sm w-full max-w-xs">
+        <img src="fotoku.jpg.jpeg" alt="Joyce Margareth Sembiring" class="w-full h-auto rounded-xl object-contain">
+    </div>
+</div>
+            </div>
+        </section>
+
+        <!-- What I Focus On Section -->
+        <section class="bg-sky-100/60 dark:bg-slate-900/60 border-y border-sky-200/70 dark:border-slate-800 py-16">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="font-serif text-3xl font-bold text-slate-900 dark:text-white">What I Focus On</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 mb-8">
+                    A quick look at the skills and topics I am currently working on.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Card 1 -->
+                    <div class="bg-white dark:bg-slate-900 p-7 rounded-2xl border border-sky-200/80 dark:border-slate-800 shadow-sm hover:border-pink-300 transition">
+                        <h3 class="font-serif text-xl font-bold text-slate-900 dark:text-white mb-2.5">Web Development</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Creating multi-page websites with semantic HTML5 and responsive layouts using Tailwind CSS.
+                        </p>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="bg-white dark:bg-slate-900 p-7 rounded-2xl border border-pink-200/80 dark:border-slate-800 shadow-sm hover:border-sky-300 transition">
+                        <h3 class="font-serif text-xl font-bold text-slate-900 dark:text-white mb-2.5">JavaScript & DOM</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Building interactive features like form validation, grade calculators, and dynamic content without frameworks.
+                        </p>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="bg-white dark:bg-slate-900 p-7 rounded-2xl border border-sky-200/80 dark:border-slate-800 shadow-sm hover:border-pink-300 transition">
+                        <h3 class="font-serif text-xl font-bold text-slate-900 dark:text-white mb-2.5">UI Design</h3>
+                        <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+                            Focusing on clean typography, soft pastel blue & pink accents, readable spacing, and consistent visual hierarchy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Web Tools Banner -->
+        <section class="max-w-6xl mx-auto px-6 py-14">
+            <div class="relative overflow-hidden bg-gradient-to-r from-sky-200 via-pink-100 to-rose-200 dark:from-sky-950 dark:via-slate-900 dark:to-pink-950 rounded-3xl p-9 md:p-12 text-center shadow-md border border-pink-200/90 dark:border-slate-700">
+                <div class="pointer-events-none -top-12 -left-12 w-44 h-44 bg-sky-300/40 dark:bg-sky-500/15 rounded-full blur-2xl absolute"></div>
+                <div class="pointer-events-none -bottom-12 -right-12 w-44 h-44 bg-pink-300/45 dark:bg-pink-500/15 rounded-full blur-2xl absolute"></div>
+
+                <div class="relative z-10 max-w-2xl mx-auto flex flex-col items-center">
+                    <span class="text-[11px] font-bold uppercase tracking-widest text-pink-600 dark:text-pink-300 bg-white/80 dark:bg-slate-800/80 px-3.5 py-1 rounded-full border border-pink-200/80 dark:border-slate-700 mb-3">
+                        Interactive Mini Apps
+                    </span>
+                    <h2 class="font-serif text-2xl md:text-4xl font-bold text-slate-900 dark:text-white">
+                        Interactive Web Tools
+                    </h2>
+                    <p class="text-sm md:text-base text-slate-600 dark:text-slate-300 mt-2.5 leading-relaxed">
+                        Check out the UNAI Grade Calculator and Student Registration Form built for this project.
+                    </p>
+
+                    <div class="mt-6 flex flex-wrap justify-center gap-3.5">
+                        <a href="grade.html" class="bg-sky-500 hover:bg-sky-600 text-white text-xs md:text-sm font-semibold px-6 py-3 rounded-xl shadow-sm transition">
+                            Grade System
+                        </a>
+                        <a href="registration.html" class="bg-white/90 hover:bg-pink-50 dark:bg-slate-800 dark:hover:bg-slate-700 text-pink-600 dark:text-pink-300 border border-pink-300 dark:border-slate-600 text-xs md:text-sm font-semibold px-6 py-3 rounded-xl shadow-sm transition">
+                            Registration
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Me Section -->
+        <section class="border-t border-sky-200/80 dark:border-slate-800 bg-sky-100/30 dark:bg-slate-900/30 py-14">
+            <div class="max-w-6xl mx-auto px-6">
+                <h2 class="font-serif text-3xl font-bold text-slate-900 dark:text-white">Contact Me</h2>
+                <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 mb-5">
+                    Feel free to connect with me through any of my social media and platforms below.
+                </p>
+                <ul class="space-y-2 text-sm text-slate-700 dark:text-slate-300">
+                    <li>Instagram — <a href="https://instagram.com/joycezly_" target="_blank" class="text-pink-600 dark:text-pink-400 hover:underline">@joycezly_</a></li>
+                <li>Facebook — <a href="https://web.facebook.com/Joyce Smb" target="_blank" class="text-sky-600 dark:text-sky-400 hover:underline">Joyce Smb</a></li>
+                <li>LinkedIn — <a href="https://www.linkedin.com/in/joyce margareth" target="_blank" class="text-pink-600 dark:text-pink-400 hover:underline">Joyce Margareth</a></li>
+                <li>GitHub — <a href="https://github.com/joyce-2582008" target="_blank" class="text-sky-600 dark:text-sky-400 hover:underline">joyce-2582008</a></li>
+                <li>YouTube — <a href="https://www.youtube.com/@joycezly" target="_blank" class="text-pink-600 dark:text-pink-400 hover:underline">@joycezly</a></li>
+                    <li>Email — <a href="mailto:2582008@unai.edu" class="text-sky-600 dark:text-sky-400 hover:underline">2582008@unai.edu</a></li>
+                </ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-sky-200/80 dark:border-slate-800 bg-white/80 dark:bg-slate-900/80">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <p>© 2026 Joyce Margareth Sembiring</p>
+            <div class="flex flex-wrap gap-6 font-medium">
+                <a href="about.html" class="hover:text-pink-500 transition">About</a>
+                <a href="portfolio.html" class="hover:text-pink-500 transition">Portfolio</a>
+                <a href="grade.html" class="hover:text-pink-500 transition">Grade System</a>
+                <a href="registration.html" class="hover:text-pink-500 transition">Register</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById("themeToggle");
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem("theme") === "dark") {
+            htmlEl.classList.add("dark");
+            themeToggle.textContent = "Light";
+        }
+        themeToggle.addEventListener("click", () => {
+            htmlEl.classList.toggle("dark");
+            const isDark = htmlEl.classList.contains("dark");
+            localStorage.setItem("theme", isDark ? "dark" : "light");
+            themeToggle.textContent = isDark ? "Light" : "Dark";
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio — Joyce Margareth Sembiring</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        serif: ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif'],
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-sky-50/80 dark:bg-slate-950 text-slate-800 dark:text-slate-100 font-sans transition-colors duration-300 flex flex-col min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-white/90 dark:bg-slate-900/90 backdrop-blur border-b border-sky-200/80 dark:border-slate-800 sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex flex-wrap justify-between items-center gap-4">
+            <a href="index.html" class="font-serif text-xl font-bold text-slate-900 dark:text-white tracking-tight">
+                Joyce Margareth Sembiring
+            </a>
+            <nav class="flex flex-wrap items-center gap-5 text-sm font-medium">
+                <a href="index.html" class="text-slate-600 dark:text-slate-300 hover:text-pink-500 transition">Home</a>
+                <a href="about.html" class="text-slate-600 dark:text-slate-300 hover:text-pink-500 transition">About</a>
+                <a href="portfolio.html" class="text-sky-600 dark:text-sky-400 font-semibold border-b-2 border-pink-400 pb-0.5">Portfolio</a>
+                <a href="grade.html" class="text-slate-600 dark:text-slate-300 hover:text-pink-500 transition">Grade System</a>
+                <a href="registration.html" class="bg-sky-500 hover:bg-pink-400 text-white px-4 py-2 rounded-lg font-semibold transition shadow-sm">Register</a>
+                <button id="themeToggle" type="button" class="border border-pink-300 dark:border-slate-700 bg-pink-50/80 dark:bg-slate-800 text-slate-700 dark:text-slate-200 px-3.5 py-1.5 rounded-lg text-xs font-semibold hover:bg-pink-100 transition">
+                    Dark
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-6 py-14 flex-grow">
+        <div class="mb-10">
+            <p class="text-xs font-bold uppercase tracking-wider text-pink-500 mb-2">Project Portfolio</p>
+            <h1 class="font-serif text-4xl font-bold text-slate-900 dark:text-white">Selected Works & Projects</h1>
+            <p class="text-slate-600 dark:text-slate-400 text-sm md:text-base mt-2 max-w-2xl">
+                Here are some web development, database, and Java OOP projects I've worked on during my studies at UNAI.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-14">
+            <!-- Project 1 -->
+            <article class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-sky-200 dark:border-slate-800 shadow-sm hover:border-pink-300 transition flex flex-col">
+                <img src="project1.png" alt="Mid-Semester Personal Website" class="w-full h-56 object-cover border-b border-sky-100 dark:border-slate-800 bg-sky-100">
+                <div class="p-7 flex-1 flex flex-col">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-xs font-semibold px-3 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs text-slate-400">2026</span>
+                    </div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white mb-2">Mid-Semester Personal Website</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                        My first multi-page personal website for the Web Programming I mid-term project, featuring Home, Biodata, My Holiday gallery, and Contact Me pages before migrating to Tailwind CSS.
+                    </p>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+                        <strong class="text-slate-800 dark:text-white">My Role:</strong> Built the multi-page HTML5 structure, custom CSS layouts, and deployed the site to my custom domain.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-5 mt-auto">
+                        <span class="bg-pink-50 dark:bg-slate-800 text-pink-600 dark:text-pink-300 text-xs px-2.5 py-1 rounded">HTML5</span>
+                        <span class="bg-pink-50 dark:bg-slate-800 text-pink-600 dark:text-pink-300 text-xs px-2.5 py-1 rounded">CSS3 Flexbox</span>
+                        <span class="bg-pink-50 dark:bg-slate-800 text-pink-600 dark:text-pink-300 text-xs px-2.5 py-1 rounded">Vercel</span>
+                    </div>
+                    <div class="pt-3 border-t border-sky-100 dark:border-slate-800 flex gap-4 text-xs font-bold">
+                        <a href="https://github.com/joyce-2582008" target="_blank" class="text-sky-600 dark:text-sky-400 hover:text-pink-500">GitHub Repo →</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 2 -->
+            <article class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-pink-200 dark:border-slate-800 shadow-sm hover:border-sky-300 transition flex flex-col">
+                <img src="project2.png" alt="Minimarket Database System" class="w-full h-56 object-cover border-b border-pink-100 dark:border-slate-800 bg-pink-100">
+                <div class="p-7 flex-1 flex flex-col">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-pink-100 dark:bg-pink-900/50 text-pink-700 dark:text-pink-300 text-xs font-semibold px-3 py-1 rounded-md">Group Project</span>
+                        <span class="text-xs text-slate-400">2026</span>
+                    </div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white mb-2">Minimarket Stock & Sales Database</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                        A relational database project designed to manage product stock, sales transactions, and inventory records for a minimarket.
+                    </p>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+                        <strong class="text-slate-800 dark:text-white">My Role:</strong> Structured relational tables, wrote MySQL queries, and tested data consistency across transactions.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-5 mt-auto">
+                        <span class="bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-300 text-xs px-2.5 py-1 rounded">MySQL</span>
+                        <span class="bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-300 text-xs px-2.5 py-1 rounded">Database Design</span>
+                        <span class="bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-300 text-xs px-2.5 py-1 rounded">SQL</span>
+                    </div>
+                    <div class="pt-3 border-t border-pink-100 dark:border-slate-800 flex gap-4 text-xs font-bold">
+                        <a href="https://github.com/joyce-2582008" target="_blank" class="text-pink-600 dark:text-pink-400 hover:text-sky-500">GitHub Repo →</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 3 -->
+            <article class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-sky-200 dark:border-slate-800 shadow-sm hover:border-pink-300 transition flex flex-col">
+                <img src="project3.png" alt="Student Grade Management System" class="w-full h-56 object-cover border-b border-sky-100 dark:border-slate-800 bg-sky-100">
+                <div class="p-7 flex-1 flex flex-col">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-xs font-semibold px-3 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs text-slate-400">2026</span>
+                    </div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white mb-2">Student Grade Management System</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                        An interactive grading calculator that computes assignment averages, rounds scores, and converts them to UNAI letter grades and grade points.
+                    </p>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+                        <strong class="text-slate-800 dark:text-white">My Role:</strong> Styled the interface with Tailwind CSS & custom CSS and wrote the JavaScript DOM validation and history logic.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-5 mt-auto">
+                        <span class="bg-pink-50 dark:bg-slate-800 text-pink-600 dark:text-pink-300 text-xs px-2.5 py-1 rounded">HTML5</span>
+                        <span class="bg-pink-50 dark:bg-slate-800 text-pink-600 dark:text-pink-300 text-xs px-2.5 py-1 rounded">Tailwind CSS</span>
+                        <span class="bg-pink-50 dark:bg-slate-800 text-pink-600 dark:text-pink-300 text-xs px-2.5 py-1 rounded">JavaScript DOM</span>
+                    </div>
+                    <div class="pt-3 border-t border-sky-100 dark:border-slate-800 flex gap-4 text-xs font-bold">
+                        <a href="grade.html" class="text-sky-600 dark:text-sky-400 hover:text-pink-500">Live Tool →</a>
+                        <a href="https://github.com/joyce-2582008" target="_blank" class="text-slate-500 hover:text-slate-800 dark:hover:text-white">GitHub Repo</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Project 4 -->
+            <article class="bg-white dark:bg-slate-900 rounded-2xl overflow-hidden border border-pink-200 dark:border-slate-800 shadow-sm hover:border-sky-300 transition flex flex-col">
+                <img src="project4.png" alt="Java OOP Project" class="w-full h-56 object-cover border-b border-pink-100 dark:border-slate-800 bg-pink-100">
+                <div class="p-7 flex-1 flex flex-col">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-sky-100 dark:bg-sky-900/50 text-sky-700 dark:text-sky-300 text-xs font-semibold px-3 py-1 rounded-md">Individual Project</span>
+                        <span class="text-xs text-slate-400">2026</span>
+                    </div>
+                    <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white mb-2">Java OOP & SOLID Principles Lab</h2>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed mb-3">
+                        Object-oriented programming coursework in Java applying polymorphism, collections, dependency injection, and SOLID principles.
+                    </p>
+                    <p class="text-sm text-slate-600 dark:text-slate-300 mb-4">
+                        <strong class="text-slate-800 dark:text-white">My Role:</strong> Implemented classes, interfaces, and modular logic in IntelliJ IDEA.
+                    </p>
+                    <div class="flex flex-wrap gap-2 mb-5 mt-auto">
+                        <span class="bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-300 text-xs px-2.5 py-1 rounded">Java</span>
+                        <span class="bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-300 text-xs px-2.5 py-1 rounded">OOP & SOLID</span>
+                        <span class="bg-sky-50 dark:bg-slate-800 text-sky-600 dark:text-sky-300 text-xs px-2.5 py-1 rounded">IntelliJ IDEA</span>
+                    </div>
+                    <div class="pt-3 border-t border-pink-100 dark:border-slate-800 flex gap-4 text-xs font-bold">
+                        <a href="https://github.com/joyce-2582008" target="_blank" class="text-pink-600 dark:text-pink-400 hover:text-sky-500">GitHub Repo →</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+
+        <section class="pt-6 border-t border-sky-200/70 dark:border-slate-800">
+            <h2 class="font-serif text-2xl font-bold text-slate-900 dark:text-white">Contact Me</h2>
+            <p class="text-sm text-slate-600 dark:text-slate-400 mt-1 mb-4">Feel free to connect with me through any of my social media and platforms below.</p>
+            <ul class="space-y-1.5 text-sm text-slate-700 dark:text-slate-300">
+                <li>Instagram — <a href="https://instagram.com/joycezly_" target="_blank" class="text-pink-600 dark:text-pink-400 hover:underline">@joycezly_</a></li>
+                <li>Facebook — <a href="https://web.facebook.com/Joyce Smb" target="_blank" class="text-sky-600 dark:text-sky-400 hover:underline">Joyce Smb</a></li>
+                <li>LinkedIn — <a href="https://www.linkedin.com/in/joyce margareth" target="_blank" class="text-pink-600 dark:text-pink-400 hover:underline">Joyce Margareth</a></li>
+                <li>GitHub — <a href="https://github.com/joyce-2582008" target="_blank" class="text-sky-600 dark:text-sky-400 hover:underline">joyce-2582008</a></li>
+                <li>YouTube — <a href="https://www.youtube.com/@joycezly" target="_blank" class="text-pink-600 dark:text-pink-400 hover:underline">@joycezly</a></li>
+                <li>Email — <a href="mailto:2582008@unai.edu" class="text-sky-600 dark:text-sky-400 hover:underline">2582008@unai.edu</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-sky-200/70 dark:border-slate-800 bg-white/60 dark:bg-slate-900/60">
+        <div class="max-w-6xl mx-auto px-6 py-6 flex flex-wrap justify-between items-center gap-4 text-xs text-slate-500 dark:text-slate-400">
+            <p>© 2026 Joyce Margareth Sembiring • NIM 2582008</p>
+            <div class="flex flex-wrap gap-5 font-medium">
+                <a href="index.html" class="hover:text-pink-500">Home</a>
+                <a href="about.html" class="hover:text-pink-500">About</a>
+                <a href="grade.html" class="hover:text-pink-500">Grade System</a>
+                <a href="registration.html" class="hover:text-pink-500">Register</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById('themeToggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+            themeToggle.textContent = 'Light';
+        }
+        themeToggle.addEventListener('click', () => {
+            htmlEl.classList.toggle('dark');
+            const isDark = htmlEl.classList.contains('dark');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+            themeToggle.textContent = isDark ? 'Light' : 'Dark';
+        });
+    </script>
+</body>
+</html>
